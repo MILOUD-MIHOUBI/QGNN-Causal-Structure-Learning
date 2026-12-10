@@ -1,0 +1,13 @@
+benchmark,variant,architecture,parameters,f1,ap,auroc
+fMRI,q9_quantum_mp,Quantum + MP,613,0.267466,0.285569,0.335431
+fMRI,q9_quantum_nomp,Quantum without MP,345,0.223746,0.350064,0.441043
+fMRI,q9_classical_mp,Classical + MP,749,0.188654,0.296533,0.430937
+fMRI,q9_classical_nomp,Classical without MP,481,0.227930,0.453319,0.554214
+fMRI,q9_classical_matched_mp,Classical Matched + MP,613,0.154929,0.283726,0.314092
+fMRI,q9_classical_matched_nomp,Classical Matched without MP,345,0.205067,0.383371,0.420702
+FinanceCPT,q9_quantum_mp,Quantum + MP,613,0.086964,0.121141,0.574306
+FinanceCPT,q9_quantum_nomp,Quantum without MP,345,0.075586,0.178140,0.589500
+FinanceCPT,q9_classical_mp,Classical + MP,749,0.069379,0.133558,0.586082
+FinanceCPT,q9_classical_nomp,Classical without MP,481,0.072853,0.126009,0.532912
+FinanceCPT,q9_classical_matched_mp,Classical Matched + MP,613,0.050708,0.069085,0.534089
+FinanceCPT,q9_classical_matched_nomp,Classical Matched without MP,345,0.074005,0.075926,0.521342

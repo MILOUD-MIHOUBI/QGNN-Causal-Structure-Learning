@@ -1,0 +1,37 @@
+% Q12 controlled evaluation ONLY (not the original 28-file result).
+% Each distinct graph receives equal weight after averaging its seeds.
+\begin{table*}[t]
+\centering
+\caption{fMRI performance by graph size in the controlled Q12 evaluation. The table shows the mean and sample standard deviation across distinct graph-level means, after averaging across seeds for each graph. This analysis is separate from the historical 28-file evaluation.}
+\label{tab:q12_fmri_by_graph_size}
+\begin{tabular}{llrrrr}
+\hline
+\textbf{Nodes} & \textbf{Architecture} & \textbf{Graphs} & \textbf{Runs} & \textbf{Mean F1} & \textbf{SD} \\
+\hline
+5 & q9\_classical\_matched\_mp & 4 & 8 & 0.1958 & 0.1417 \\
+5 & q9\_classical\_matched\_nomp & 4 & 8 & 0.2833 & 0.1667 \\
+5 & q9\_classical\_mp & 4 & 8 & 0.2167 & 0.3145 \\
+5 & q9\_classical\_nomp & 4 & 8 & 0.3167 & 0.2848 \\
+5 & q9\_quantum\_mp & 4 & 8 & 0.3917 & 0.2833 \\
+5 & q9\_quantum\_nomp & 4 & 8 & 0.2792 & 0.2800 \\
+10 & q9\_classical\_matched\_mp & 1 & 2 & 0.1360 & -- \\
+10 & q9\_classical\_matched\_nomp & 1 & 2 & 0.1625 & -- \\
+10 & q9\_classical\_mp & 1 & 2 & 0.3472 & -- \\
+10 & q9\_classical\_nomp & 1 & 2 & 0.1250 & -- \\
+10 & q9\_quantum\_mp & 1 & 2 & 0.1667 & -- \\
+10 & q9\_quantum\_nomp & 1 & 2 & 0.2500 & -- \\
+15 & q9\_classical\_matched\_mp & 1 & 2 & 0.0870 & -- \\
+15 & q9\_classical\_matched\_nomp & 1 & 2 & 0.0698 & -- \\
+15 & q9\_classical\_mp & 1 & 2 & 0.0833 & -- \\
+15 & q9\_classical\_nomp & 1 & 2 & 0.1800 & -- \\
+15 & q9\_quantum\_mp & 1 & 2 & 0.0870 & -- \\
+15 & q9\_quantum\_nomp & 1 & 2 & 0.1739 & -- \\
+50 & q9\_classical\_matched\_mp & 1 & 2 & 0.0782 & -- \\
+50 & q9\_classical\_matched\_nomp & 1 & 2 & 0.0699 & -- \\
+50 & q9\_classical\_mp & 1 & 2 & 0.0234 & -- \\
+50 & q9\_classical\_nomp & 1 & 2 & 0.0239 & -- \\
+50 & q9\_quantum\_mp & 1 & 2 & 0.0520 & -- \\
+50 & q9\_quantum\_nomp & 1 & 2 & 0.0256 & -- \\
+\hline
+\end{tabular}
+\end{table*}

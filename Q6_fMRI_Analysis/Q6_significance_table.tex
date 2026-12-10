@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Exploratory Paired Graph-Level Sign-Flip Tests for Quantum + MP Versus Parameter-Matched Classical + MP Under the Primary Q12 Protocol}
+\label{tab:q6_paired_significance}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{llrrrr}
+\hline
+\textbf{Benchmark} & \textbf{Metric} & $\boldsymbol{\Delta}$ & \textbf{Graphs} & $\boldsymbol{p}$ & $\boldsymbol{p_{\mathrm{Holm}}}$ \\
+\hline
+fMRI & F1 & +0.1125 & 7 & 0.3125 & 1.0000 \\
+fMRI & AP & +0.0018 & 7 & 1.0000 & 1.0000 \\
+fMRI & AUROC & +0.0213 & 7 & 0.9375 & 1.0000 \\
+FinanceCPT & F1 & +0.0363 & 9 & 0.3359 & 1.0000 \\
+FinanceCPT & AP & +0.0521 & 9 & 0.0195 & 0.1172 \\
+FinanceCPT & AUROC & +0.0402 & 9 & 0.2266 & 1.0000 \\
+\hline
+\end{tabular}}
+\vspace{1mm}
+\parbox{\columnwidth}{\footnotesize\textit{Note:} Two-sided exact paired sign-flip tests use graph-level means over seeds 11 and 22. Holm adjustment is applied across six tests. Exploratory interpretation is required because the number of graph structures is small and graph independence may not hold.}
+\end{table}

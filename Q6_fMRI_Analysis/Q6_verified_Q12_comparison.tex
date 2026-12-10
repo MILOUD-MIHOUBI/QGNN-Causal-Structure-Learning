@@ -1,0 +1,31 @@
+\begin{table*}[t]
+\centering
+\caption{Controlled Quantum--Classical Comparison Under the Primary Q12 Evaluation Protocol}
+\label{tab:quantum_classical_comparison}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llcccc}
+\hline
+\textbf{Benchmark} & \textbf{Architecture} & \textbf{Parameters} & \textbf{F1} & \textbf{AP} & \textbf{AUROC} \\
+\hline
+\multicolumn{6}{l}{\textit{fMRI Benchmark (7 Distinct Graph Structures)}} \\
+\hline
+fMRI & Quantum + MP & 613 & \textbf{0.2675} & 0.2856 & 0.3354 \\
+fMRI & Quantum without MP & 345 & 0.2237 & 0.3501 & 0.4410 \\
+fMRI & Classical + MP & 749 & 0.1887 & 0.2965 & 0.4309 \\
+fMRI & Classical without MP & 481 & 0.2279 & \textbf{0.4533} & \textbf{0.5542} \\
+fMRI & Classical Matched + MP & 613 & 0.1549 & 0.2837 & 0.3141 \\
+fMRI & Classical Matched without MP & 345 & 0.2051 & 0.3834 & 0.4207 \\
+\hline
+\multicolumn{6}{l}{\textit{FinanceCPT Benchmark (9 Distinct Graph Structures)}} \\
+\hline
+FinanceCPT & Quantum + MP & 613 & \textbf{0.0870} & 0.1211 & 0.5743 \\
+FinanceCPT & Quantum without MP & 345 & 0.0756 & \textbf{0.1781} & \textbf{0.5895} \\
+FinanceCPT & Classical + MP & 749 & 0.0694 & 0.1336 & 0.5861 \\
+FinanceCPT & Classical without MP & 481 & 0.0729 & 0.1260 & 0.5329 \\
+FinanceCPT & Classical Matched + MP & 613 & 0.0507 & 0.0691 & 0.5341 \\
+FinanceCPT & Classical Matched without MP & 345 & 0.0740 & 0.0759 & 0.5213 \\
+\hline
+\end{tabular}
+}
+\parbox{\textwidth}{\footnotesize\textit{Note:} Q12 primary evaluation: 7 fMRI and 9 FinanceCPT distinct graph structures, 2 random seeds (11 and 22), 6 architectures (192 training runs). Metrics are first averaged across seeds per structure, then across structures. Bold values indicate the highest value for each metric within each benchmark. This table does not describe the historical 28-file in-sample reconstruction experiments.}
+\end{table*}

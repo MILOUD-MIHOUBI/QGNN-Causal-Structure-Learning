@@ -1,0 +1,32 @@
+# Python environments and temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+*credentials*.json
+*secret*.json
+
+# Datasets: use authorized download links or scripts
+/datasets/
+/ancien_code/datasets/
+
+# Raw experimental outputs and model checkpoints
+/results/
+*.pt
+*.pth
+*.ckpt
+
+# Temporary archives and local outputs
+*.zip
+*.log
+*.tmp
