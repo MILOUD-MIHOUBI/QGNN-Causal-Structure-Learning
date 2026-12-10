@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{llrrrrr}
+\hline
+Benchmark & Architecture & Params & F1 & AP & AUROC & Train (s) \\
+\hline
+FinanceCPT & Quantum + MP & 613 & 0.1219 & 0.1370 & 0.4954 & 321.044 \\
+FinanceCPT & Classical matched + MP & 613 & 0.0854 & 0.0918 & 0.5292 & 0.103 \\
+FinanceCPT & Classical + MP & 749 & 0.0801 & 0.0983 & 0.5131 & 0.151 \\
+FinanceCPT & Quantum without MP & 345 & 0.1078 & 0.0972 & 0.5364 & 335.334 \\
+FinanceCPT & Classical matched without MP & 345 & 0.0945 & 0.0919 & 0.5097 & 0.059 \\
+FinanceCPT & Classical without MP & 481 & 0.0699 & 0.0634 & 0.4524 & 0.081 \\
+\hline
+fMRI & Quantum + MP & 613 & 0.0624 & 0.0609 & 0.4318 & 310.690 \\
+fMRI & Classical matched + MP & 613 & 0.0886 & 0.0856 & 0.5005 & 0.067 \\
+fMRI & Classical + MP & 749 & 0.0705 & 0.0814 & 0.4611 & 0.090 \\
+fMRI & Quantum without MP & 345 & 0.0547 & 0.0907 & 0.4971 & 387.072 \\
+fMRI & Classical matched without MP & 345 & 0.0652 & 0.0790 & 0.4064 & 0.043 \\
+fMRI & Classical without MP & 481 & 0.0991 & 0.0726 & 0.4627 & 0.059 \\
+\hline
+\end{tabular}
+\caption{Mean test performance across graph structures. Random seeds are averaged within each graph before graph-level averaging.}
+\label{tab:robustness_models}
+\end{table*}

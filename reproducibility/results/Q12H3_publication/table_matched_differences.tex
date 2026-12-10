@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{llrrrr}
+\hline
+Protocol & Dataset & Graphs & $\Delta$F1 & $\Delta$AP & $\Delta$AUROC \\
+\hline
+Main & FinanceCPT & 9 & +0.0363 & +0.0521 & +0.0402 \\
+Main & fMRI & 7 & +0.1125 & +0.0018 & +0.0213 \\
+Robustness & FinanceCPT & 2 & +0.0366 & +0.0453 & -0.0339 \\
+Robustness & fMRI & 2 & -0.0262 & -0.0247 & -0.0687 \\
+\hline
+\end{tabular}
+\caption{Paired graph-level differences: hybrid quantum message-passing model minus parameter-matched classical message-passing model. The robustness protocol includes four selected graphs and is not a separate benchmark-wide generalization estimate.}
+\label{tab:matched_differences}
+\end{table}

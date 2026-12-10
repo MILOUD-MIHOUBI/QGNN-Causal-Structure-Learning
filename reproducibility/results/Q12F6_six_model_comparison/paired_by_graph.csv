@@ -1,0 +1,241 @@
+benchmark,graph_id,comparison,metric,delta
+FinanceCPT,manyinputs_returns30007000,Quantum MP - Classical Matched MP,test_f1,0.26785714285714285
+FinanceCPT,random-rels_20_1A_returns30007000,Quantum MP - Classical Matched MP,test_f1,0.026286411879248642
+FinanceCPT,random-rels_20_1B_returns30007000,Quantum MP - Classical Matched MP,test_f1,-0.03641724828220519
+FinanceCPT,random-rels_20_1C_returns30007000,Quantum MP - Classical Matched MP,test_f1,-0.07670250896057346
+FinanceCPT,random-rels_20_1D_returns30007000,Quantum MP - Classical Matched MP,test_f1,0.048519407763105205
+FinanceCPT,random-rels_20_1E_returns30007000,Quantum MP - Classical Matched MP,test_f1,-0.00884173297966405
+FinanceCPT,random-rels_20_1_3_returns30007000,Quantum MP - Classical Matched MP,test_f1,-0.0076923076923077
+FinanceCPT,random-rels_40_1_3_returns30007000,Quantum MP - Classical Matched MP,test_f1,0.06059330948874395
+FinanceCPT,random-rels_40_1_returns30007000,Quantum MP - Classical Matched MP,test_f1,0.05269981809407134
+FinanceCPT,manyinputs_returns30007000,Quantum MP - Classical Matched MP,test_average_precision,0.3020833333333333
+FinanceCPT,random-rels_20_1A_returns30007000,Quantum MP - Classical Matched MP,test_average_precision,0.007181512153562254
+FinanceCPT,random-rels_20_1B_returns30007000,Quantum MP - Classical Matched MP,test_average_precision,-0.013081596144239802
+FinanceCPT,random-rels_20_1C_returns30007000,Quantum MP - Classical Matched MP,test_average_precision,0.06958383427647186
+FinanceCPT,random-rels_20_1D_returns30007000,Quantum MP - Classical Matched MP,test_average_precision,0.006830316214636749
+FinanceCPT,random-rels_20_1E_returns30007000,Quantum MP - Classical Matched MP,test_average_precision,0.025930999112652155
+FinanceCPT,random-rels_20_1_3_returns30007000,Quantum MP - Classical Matched MP,test_average_precision,0.039341335488653754
+FinanceCPT,random-rels_40_1_3_returns30007000,Quantum MP - Classical Matched MP,test_average_precision,0.012847171767500554
+FinanceCPT,random-rels_40_1_returns30007000,Quantum MP - Classical Matched MP,test_average_precision,0.01779221584625615
+FinanceCPT,manyinputs_returns30007000,Quantum MP - Classical Matched MP,test_auroc,0.0714285714285714
+FinanceCPT,random-rels_20_1A_returns30007000,Quantum MP - Classical Matched MP,test_auroc,0.03663793103448276
+FinanceCPT,random-rels_20_1B_returns30007000,Quantum MP - Classical Matched MP,test_auroc,0.02155172413793105
+FinanceCPT,random-rels_20_1C_returns30007000,Quantum MP - Classical Matched MP,test_auroc,-0.1400862068965517
+FinanceCPT,random-rels_20_1D_returns30007000,Quantum MP - Classical Matched MP,test_auroc,0.07758620689655177
+FinanceCPT,random-rels_20_1E_returns30007000,Quantum MP - Classical Matched MP,test_auroc,0.198005698005698
+FinanceCPT,random-rels_20_1_3_returns30007000,Quantum MP - Classical Matched MP,test_auroc,0.07004310344827591
+FinanceCPT,random-rels_40_1_3_returns30007000,Quantum MP - Classical Matched MP,test_auroc,0.0541294642857143
+FinanceCPT,random-rels_40_1_returns30007000,Quantum MP - Classical Matched MP,test_auroc,-0.02734375
+FinanceCPT,manyinputs_returns30007000,Quantum noMP - Classical Matched noMP,test_f1,0.20238095238095236
+FinanceCPT,random-rels_20_1A_returns30007000,Quantum noMP - Classical Matched noMP,test_f1,-0.012355744613809144
+FinanceCPT,random-rels_20_1B_returns30007000,Quantum noMP - Classical Matched noMP,test_f1,-0.029004974080214893
+FinanceCPT,random-rels_20_1C_returns30007000,Quantum noMP - Classical Matched noMP,test_f1,-0.07788686302010286
+FinanceCPT,random-rels_20_1D_returns30007000,Quantum noMP - Classical Matched noMP,test_f1,-0.0010698135147938909
+FinanceCPT,random-rels_20_1E_returns30007000,Quantum noMP - Classical Matched noMP,test_f1,0.0
+FinanceCPT,random-rels_20_1_3_returns30007000,Quantum noMP - Classical Matched noMP,test_f1,0.09221311475409841
+FinanceCPT,random-rels_40_1_3_returns30007000,Quantum noMP - Classical Matched noMP,test_f1,-0.11401253414751725
+FinanceCPT,random-rels_40_1_returns30007000,Quantum noMP - Classical Matched noMP,test_f1,-0.04603437535394725
+FinanceCPT,manyinputs_returns30007000,Quantum noMP - Classical Matched noMP,test_average_precision,0.8333333333333334
+FinanceCPT,random-rels_20_1A_returns30007000,Quantum noMP - Classical Matched noMP,test_average_precision,-0.001034494097787754
+FinanceCPT,random-rels_20_1B_returns30007000,Quantum noMP - Classical Matched noMP,test_average_precision,0.032103669448046254
+FinanceCPT,random-rels_20_1C_returns30007000,Quantum noMP - Classical Matched noMP,test_average_precision,-0.03740709811824525
+FinanceCPT,random-rels_20_1D_returns30007000,Quantum noMP - Classical Matched noMP,test_average_precision,0.053417479621433506
+FinanceCPT,random-rels_20_1E_returns30007000,Quantum noMP - Classical Matched noMP,test_average_precision,0.049907710540380346
+FinanceCPT,random-rels_20_1_3_returns30007000,Quantum noMP - Classical Matched noMP,test_average_precision,0.0235238178737764
+FinanceCPT,random-rels_40_1_3_returns30007000,Quantum noMP - Classical Matched noMP,test_average_precision,-0.0012924651695205014
+FinanceCPT,random-rels_40_1_returns30007000,Quantum noMP - Classical Matched noMP,test_average_precision,-0.032627767884791464
+FinanceCPT,manyinputs_returns30007000,Quantum noMP - Classical Matched noMP,test_auroc,0.04201680672268904
+FinanceCPT,random-rels_20_1A_returns30007000,Quantum noMP - Classical Matched noMP,test_auroc,-0.10452586206896558
+FinanceCPT,random-rels_20_1B_returns30007000,Quantum noMP - Classical Matched noMP,test_auroc,0.18642241379310354
+FinanceCPT,random-rels_20_1C_returns30007000,Quantum noMP - Classical Matched noMP,test_auroc,-0.15301724137931044
+FinanceCPT,random-rels_20_1D_returns30007000,Quantum noMP - Classical Matched noMP,test_auroc,0.24784482758620685
+FinanceCPT,random-rels_20_1E_returns30007000,Quantum noMP - Classical Matched noMP,test_auroc,0.2905982905982906
+FinanceCPT,random-rels_20_1_3_returns30007000,Quantum noMP - Classical Matched noMP,test_auroc,-0.08620689655172414
+FinanceCPT,random-rels_40_1_3_returns30007000,Quantum noMP - Classical Matched noMP,test_auroc,0.10323660714285715
+FinanceCPT,random-rels_40_1_returns30007000,Quantum noMP - Classical Matched noMP,test_auroc,0.08705357142857145
+FinanceCPT,manyinputs_returns30007000,Quantum MP - Classical MP,test_f1,0.06785714285714284
+FinanceCPT,random-rels_20_1A_returns30007000,Quantum MP - Classical MP,test_f1,0.05880673708250064
+FinanceCPT,random-rels_20_1B_returns30007000,Quantum MP - Classical MP,test_f1,-0.004779788323659946
+FinanceCPT,random-rels_20_1C_returns30007000,Quantum MP - Classical MP,test_f1,-0.07675356339084771
+FinanceCPT,random-rels_20_1D_returns30007000,Quantum MP - Classical MP,test_f1,-0.0032121939684965004
+FinanceCPT,random-rels_20_1E_returns30007000,Quantum MP - Classical MP,test_f1,-0.0100732600732601
+FinanceCPT,random-rels_20_1_3_returns30007000,Quantum MP - Classical MP,test_f1,0.0256410256410256
+FinanceCPT,random-rels_40_1_3_returns30007000,Quantum MP - Classical MP,test_f1,0.005403525046382196
+FinanceCPT,random-rels_40_1_returns30007000,Quantum MP - Classical MP,test_f1,0.09537546988373109
+FinanceCPT,manyinputs_returns30007000,Quantum MP - Classical MP,test_average_precision,-0.20833333333333337
+FinanceCPT,random-rels_20_1A_returns30007000,Quantum MP - Classical MP,test_average_precision,-0.059162799054829435
+FinanceCPT,random-rels_20_1B_returns30007000,Quantum MP - Classical MP,test_average_precision,-0.012598028004368295
+FinanceCPT,random-rels_20_1C_returns30007000,Quantum MP - Classical MP,test_average_precision,0.09198461536971439
+FinanceCPT,random-rels_20_1D_returns30007000,Quantum MP - Classical MP,test_average_precision,-0.0081532981159197
+FinanceCPT,random-rels_20_1E_returns30007000,Quantum MP - Classical MP,test_average_precision,-0.007627837807874294
+FinanceCPT,random-rels_20_1_3_returns30007000,Quantum MP - Classical MP,test_average_precision,0.031090331690768504
+FinanceCPT,random-rels_40_1_3_returns30007000,Quantum MP - Classical MP,test_average_precision,0.014938388554544504
+FinanceCPT,random-rels_40_1_returns30007000,Quantum MP - Classical MP,test_average_precision,0.046109035957877645
+FinanceCPT,manyinputs_returns30007000,Quantum MP - Classical MP,test_auroc,1.1102230246251565e-16
+FinanceCPT,random-rels_20_1A_returns30007000,Quantum MP - Classical MP,test_auroc,-0.056034482758620774
+FinanceCPT,random-rels_20_1B_returns30007000,Quantum MP - Classical MP,test_auroc,-0.0625
+FinanceCPT,random-rels_20_1C_returns30007000,Quantum MP - Classical MP,test_auroc,-0.0862068965517242
+FinanceCPT,random-rels_20_1D_returns30007000,Quantum MP - Classical MP,test_auroc,-0.08512931034482757
+FinanceCPT,random-rels_20_1E_returns30007000,Quantum MP - Classical MP,test_auroc,0.054131054131054124
+FinanceCPT,random-rels_20_1_3_returns30007000,Quantum MP - Classical MP,test_auroc,-0.023706896551724088
+FinanceCPT,random-rels_40_1_3_returns30007000,Quantum MP - Classical MP,test_auroc,0.0758928571428571
+FinanceCPT,random-rels_40_1_returns30007000,Quantum MP - Classical MP,test_auroc,0.0775669642857143
+FinanceCPT,manyinputs_returns30007000,Quantum MP - Quantum noMP,test_f1,0.0654761904761905
+FinanceCPT,random-rels_20_1A_returns30007000,Quantum MP - Quantum noMP,test_f1,0.010332988608752244
+FinanceCPT,random-rels_20_1B_returns30007000,Quantum MP - Quantum noMP,test_f1,-0.00803287875957405
+FinanceCPT,random-rels_20_1C_returns30007000,Quantum MP - Quantum noMP,test_f1,0.0
+FinanceCPT,random-rels_20_1D_returns30007000,Quantum MP - Quantum noMP,test_f1,-0.008147258903561445
+FinanceCPT,random-rels_20_1E_returns30007000,Quantum MP - Quantum noMP,test_f1,0.0012507817385865976
+FinanceCPT,random-rels_20_1_3_returns30007000,Quantum MP - Quantum noMP,test_f1,-0.0993589743589744
+FinanceCPT,random-rels_40_1_3_returns30007000,Quantum MP - Quantum noMP,test_f1,0.1224489795918367
+FinanceCPT,random-rels_40_1_returns30007000,Quantum MP - Quantum noMP,test_f1,0.01842597426993639
+FinanceCPT,manyinputs_returns30007000,Quantum MP - Quantum noMP,test_average_precision,-0.5833333333333334
+FinanceCPT,random-rels_20_1A_returns30007000,Quantum MP - Quantum noMP,test_average_precision,0.004485216641660204
+FinanceCPT,random-rels_20_1B_returns30007000,Quantum MP - Quantum noMP,test_average_precision,-0.021846490904509408
+FinanceCPT,random-rels_20_1C_returns30007000,Quantum MP - Quantum noMP,test_average_precision,0.11016983727018524
+FinanceCPT,random-rels_20_1D_returns30007000,Quantum MP - Quantum noMP,test_average_precision,-0.04209478190480976
+FinanceCPT,random-rels_20_1E_returns30007000,Quantum MP - Quantum noMP,test_average_precision,-0.014348181719196745
+FinanceCPT,random-rels_20_1_3_returns30007000,Quantum MP - Quantum noMP,test_average_precision,0.0026070251197443522
+FinanceCPT,random-rels_40_1_3_returns30007000,Quantum MP - Quantum noMP,test_average_precision,0.0025599125015881574
+FinanceCPT,random-rels_40_1_returns30007000,Quantum MP - Quantum noMP,test_average_precision,0.028814214590458354
+FinanceCPT,manyinputs_returns30007000,Quantum MP - Quantum noMP,test_auroc,-0.012605042016806678
+FinanceCPT,random-rels_20_1A_returns30007000,Quantum MP - Quantum noMP,test_auroc,0.05926724137931033
+FinanceCPT,random-rels_20_1B_returns30007000,Quantum MP - Quantum noMP,test_auroc,-0.15840517241379315
+FinanceCPT,random-rels_20_1C_returns30007000,Quantum MP - Quantum noMP,test_auroc,0.017241379310344807
+FinanceCPT,random-rels_20_1D_returns30007000,Quantum MP - Quantum noMP,test_auroc,-0.09051724137931033
+FinanceCPT,random-rels_20_1E_returns30007000,Quantum MP - Quantum noMP,test_auroc,0.0883190883190883
+FinanceCPT,random-rels_20_1_3_returns30007000,Quantum MP - Quantum noMP,test_auroc,0.0431034482758621
+FinanceCPT,random-rels_40_1_3_returns30007000,Quantum MP - Quantum noMP,test_auroc,-0.0357142857142857
+FinanceCPT,random-rels_40_1_returns30007000,Quantum MP - Quantum noMP,test_auroc,-0.0474330357142857
+FinanceCPT,manyinputs_returns30007000,Classical Matched MP - Matched noMP,test_f1,0.0
+FinanceCPT,random-rels_20_1A_returns30007000,Classical Matched MP - Matched noMP,test_f1,-0.02830916788430554
+FinanceCPT,random-rels_20_1B_returns30007000,Classical Matched MP - Matched noMP,test_f1,-0.0006206045575837538
+FinanceCPT,random-rels_20_1C_returns30007000,Classical Matched MP - Matched noMP,test_f1,-0.0011843540595294078
+FinanceCPT,random-rels_20_1D_returns30007000,Classical Matched MP - Matched noMP,test_f1,-0.057736480181460534
+FinanceCPT,random-rels_20_1E_returns30007000,Classical Matched MP - Matched noMP,test_f1,0.010092514718250647
+FinanceCPT,random-rels_20_1_3_returns30007000,Classical Matched MP - Matched noMP,test_f1,0.0005464480874316988
+FinanceCPT,random-rels_40_1_3_returns30007000,Classical Matched MP - Matched noMP,test_f1,-0.052156864044424496
+FinanceCPT,random-rels_40_1_returns30007000,Classical Matched MP - Matched noMP,test_f1,-0.0803082191780822
+FinanceCPT,manyinputs_returns30007000,Classical Matched MP - Matched noMP,test_average_precision,-0.0520833333333333
+FinanceCPT,random-rels_20_1A_returns30007000,Classical Matched MP - Matched noMP,test_average_precision,-0.003730789609689804
+FinanceCPT,random-rels_20_1B_returns30007000,Classical Matched MP - Matched noMP,test_average_precision,0.023338774687776648
+FinanceCPT,random-rels_20_1C_returns30007000,Classical Matched MP - Matched noMP,test_average_precision,0.0031789048754681387
+FinanceCPT,random-rels_20_1D_returns30007000,Classical Matched MP - Matched noMP,test_average_precision,0.004492381501987001
+FinanceCPT,random-rels_20_1E_returns30007000,Classical Matched MP - Matched noMP,test_average_precision,0.009628529708531446
+FinanceCPT,random-rels_20_1_3_returns30007000,Classical Matched MP - Matched noMP,test_average_precision,-0.013210492495133001
+FinanceCPT,random-rels_40_1_3_returns30007000,Classical Matched MP - Matched noMP,test_average_precision,-0.011579724435432898
+FinanceCPT,random-rels_40_1_returns30007000,Classical Matched MP - Matched noMP,test_average_precision,-0.02160576914058926
+FinanceCPT,manyinputs_returns30007000,Classical Matched MP - Matched noMP,test_auroc,-0.04201680672268904
+FinanceCPT,random-rels_20_1A_returns30007000,Classical Matched MP - Matched noMP,test_auroc,-0.08189655172413801
+FinanceCPT,random-rels_20_1B_returns30007000,Classical Matched MP - Matched noMP,test_auroc,0.006465517241379337
+FinanceCPT,random-rels_20_1C_returns30007000,Classical Matched MP - Matched noMP,test_auroc,0.004310344827586077
+FinanceCPT,random-rels_20_1D_returns30007000,Classical Matched MP - Matched noMP,test_auroc,0.07974137931034475
+FinanceCPT,random-rels_20_1E_returns30007000,Classical Matched MP - Matched noMP,test_auroc,0.18091168091168092
+FinanceCPT,random-rels_20_1_3_returns30007000,Classical Matched MP - Matched noMP,test_auroc,-0.11314655172413796
+FinanceCPT,random-rels_40_1_3_returns30007000,Classical Matched MP - Matched noMP,test_auroc,0.01339285714285715
+FinanceCPT,random-rels_40_1_returns30007000,Classical Matched MP - Matched noMP,test_auroc,0.06696428571428575
+fMRI,timeseries1,Quantum MP - Classical Matched MP,test_f1,-0.3333333333333333
+fMRI,timeseries13,Quantum MP - Classical Matched MP,test_f1,0.41666666666666663
+fMRI,timeseries14,Quantum MP - Classical Matched MP,test_f1,0.2
+fMRI,timeseries16,Quantum MP - Classical Matched MP,test_f1,0.5
+fMRI,timeseries2,Quantum MP - Classical Matched MP,test_f1,0.030701754385964952
+fMRI,timeseries3,Quantum MP - Classical Matched MP,test_f1,0.0
+fMRI,timeseries4,Quantum MP - Classical Matched MP,test_f1,-0.026276276276276295
+fMRI,timeseries1,Quantum MP - Classical Matched MP,test_average_precision,-0.375
+fMRI,timeseries13,Quantum MP - Classical Matched MP,test_average_precision,0.0
+fMRI,timeseries14,Quantum MP - Classical Matched MP,test_average_precision,0.125
+fMRI,timeseries16,Quantum MP - Classical Matched MP,test_average_precision,0.29166666666666663
+fMRI,timeseries2,Quantum MP - Classical Matched MP,test_average_precision,-0.0045320692379516025
+fMRI,timeseries3,Quantum MP - Classical Matched MP,test_average_precision,-0.017969261549609566
+fMRI,timeseries4,Quantum MP - Classical Matched MP,test_average_precision,-0.0062704604095652
+fMRI,timeseries1,Quantum MP - Classical Matched MP,test_auroc,-0.5
+fMRI,timeseries13,Quantum MP - Classical Matched MP,test_auroc,0.0
+fMRI,timeseries14,Quantum MP - Classical Matched MP,test_auroc,0.33333333333333337
+fMRI,timeseries16,Quantum MP - Classical Matched MP,test_auroc,0.33333333333333326
+fMRI,timeseries2,Quantum MP - Classical Matched MP,test_auroc,0.0
+fMRI,timeseries3,Quantum MP - Classical Matched MP,test_auroc,-0.032894736842105254
+fMRI,timeseries4,Quantum MP - Classical Matched MP,test_auroc,0.015603207810320763
+fMRI,timeseries1,Quantum noMP - Classical Matched noMP,test_f1,-0.2
+fMRI,timeseries13,Quantum noMP - Classical Matched noMP,test_f1,0.1333333333333333
+fMRI,timeseries14,Quantum noMP - Classical Matched noMP,test_f1,0.0
+fMRI,timeseries16,Quantum noMP - Classical Matched noMP,test_f1,0.04999999999999999
+fMRI,timeseries2,Quantum noMP - Classical Matched noMP,test_f1,0.0875
+fMRI,timeseries3,Quantum noMP - Classical Matched noMP,test_f1,0.10414560161779571
+fMRI,timeseries4,Quantum noMP - Classical Matched noMP,test_f1,-0.0442251670217897
+fMRI,timeseries1,Quantum noMP - Classical Matched noMP,test_average_precision,-0.125
+fMRI,timeseries13,Quantum noMP - Classical Matched noMP,test_average_precision,1.1102230246251565e-16
+fMRI,timeseries14,Quantum noMP - Classical Matched noMP,test_average_precision,0.125
+fMRI,timeseries16,Quantum noMP - Classical Matched noMP,test_average_precision,-0.08333333333333337
+fMRI,timeseries2,Quantum noMP - Classical Matched noMP,test_average_precision,-0.21655844155844162
+fMRI,timeseries3,Quantum noMP - Classical Matched noMP,test_average_precision,0.10239785212451319
+fMRI,timeseries4,Quantum noMP - Classical Matched noMP,test_average_precision,-0.0356525766966322
+fMRI,timeseries1,Quantum noMP - Classical Matched noMP,test_auroc,-0.33333333333333337
+fMRI,timeseries13,Quantum noMP - Classical Matched noMP,test_auroc,0.0
+fMRI,timeseries14,Quantum noMP - Classical Matched noMP,test_auroc,0.33333333333333337
+fMRI,timeseries16,Quantum noMP - Classical Matched noMP,test_auroc,-0.16666666666666674
+fMRI,timeseries2,Quantum noMP - Classical Matched noMP,test_auroc,-0.09375
+fMRI,timeseries3,Quantum noMP - Classical Matched noMP,test_auroc,0.375
+fMRI,timeseries4,Quantum noMP - Classical Matched noMP,test_auroc,0.027806834030683403
+fMRI,timeseries1,Quantum MP - Classical MP,test_f1,0.0
+fMRI,timeseries13,Quantum MP - Classical MP,test_f1,0.0
+fMRI,timeseries14,Quantum MP - Classical MP,test_f1,0.2
+fMRI,timeseries16,Quantum MP - Classical MP,test_f1,0.5
+fMRI,timeseries2,Quantum MP - Classical MP,test_f1,-0.18055555555555555
+fMRI,timeseries3,Quantum MP - Classical MP,test_f1,0.0036231884057971037
+fMRI,timeseries4,Quantum MP - Classical MP,test_f1,0.0286167614090359
+fMRI,timeseries1,Quantum MP - Classical MP,test_average_precision,-0.125
+fMRI,timeseries13,Quantum MP - Classical MP,test_average_precision,-0.08333333333333337
+fMRI,timeseries14,Quantum MP - Classical MP,test_average_precision,0.0
+fMRI,timeseries16,Quantum MP - Classical MP,test_average_precision,0.25
+fMRI,timeseries2,Quantum MP - Classical MP,test_average_precision,-0.12040508511096742
+fMRI,timeseries3,Quantum MP - Classical MP,test_average_precision,0.0006801639303112977
+fMRI,timeseries4,Quantum MP - Classical MP,test_average_precision,0.0013045394848662482
+fMRI,timeseries1,Quantum MP - Classical MP,test_auroc,-0.33333333333333337
+fMRI,timeseries13,Quantum MP - Classical MP,test_auroc,-0.25
+fMRI,timeseries14,Quantum MP - Classical MP,test_auroc,0.0
+fMRI,timeseries16,Quantum MP - Classical MP,test_auroc,0.16666666666666663
+fMRI,timeseries2,Quantum MP - Classical MP,test_auroc,-0.421875
+fMRI,timeseries3,Quantum MP - Classical MP,test_auroc,0.12171052631578949
+fMRI,timeseries4,Quantum MP - Classical MP,test_auroc,0.048291492329149255
+fMRI,timeseries1,Quantum MP - Quantum noMP,test_f1,0.0
+fMRI,timeseries13,Quantum MP - Quantum noMP,test_f1,0.0
+fMRI,timeseries14,Quantum MP - Quantum noMP,test_f1,0.2
+fMRI,timeseries16,Quantum MP - Quantum noMP,test_f1,0.25
+fMRI,timeseries2,Quantum MP - Quantum noMP,test_f1,-0.08333333333333334
+fMRI,timeseries3,Quantum MP - Quantum noMP,test_f1,-0.0869565217391304
+fMRI,timeseries4,Quantum MP - Quantum noMP,test_f1,0.026330300523848903
+fMRI,timeseries1,Quantum MP - Quantum noMP,test_average_precision,-0.04166666666666663
+fMRI,timeseries13,Quantum MP - Quantum noMP,test_average_precision,-0.04166666666666674
+fMRI,timeseries14,Quantum MP - Quantum noMP,test_average_precision,0.0
+fMRI,timeseries16,Quantum MP - Quantum noMP,test_average_precision,0.0
+fMRI,timeseries2,Quantum MP - Quantum noMP,test_average_precision,-0.23241807212395443
+fMRI,timeseries3,Quantum MP - Quantum noMP,test_average_precision,-0.1310464621268101
+fMRI,timeseries4,Quantum MP - Quantum noMP,test_average_precision,-0.00467259125891745
+fMRI,timeseries1,Quantum MP - Quantum noMP,test_auroc,-0.16666666666666666
+fMRI,timeseries13,Quantum MP - Quantum noMP,test_auroc,-0.125
+fMRI,timeseries14,Quantum MP - Quantum noMP,test_auroc,0.0
+fMRI,timeseries16,Quantum MP - Quantum noMP,test_auroc,0.0
+fMRI,timeseries2,Quantum MP - Quantum noMP,test_auroc,-0.21875
+fMRI,timeseries3,Quantum MP - Quantum noMP,test_auroc,-0.23026315789473684
+fMRI,timeseries4,Quantum MP - Quantum noMP,test_auroc,0.001394700139470073
+fMRI,timeseries1,Classical Matched MP - Matched noMP,test_f1,0.1333333333333333
+fMRI,timeseries13,Classical Matched MP - Matched noMP,test_f1,-0.2833333333333333
+fMRI,timeseries14,Classical Matched MP - Matched noMP,test_f1,0.0
+fMRI,timeseries16,Classical Matched MP - Matched noMP,test_f1,-0.2
+fMRI,timeseries2,Classical Matched MP - Matched noMP,test_f1,-0.0265350877192983
+fMRI,timeseries3,Classical Matched MP - Matched noMP,test_f1,0.017189079878665303
+fMRI,timeseries4,Classical Matched MP - Matched noMP,test_f1,0.0083814097783355
+fMRI,timeseries1,Classical Matched MP - Matched noMP,test_average_precision,0.20833333333333337
+fMRI,timeseries13,Classical Matched MP - Matched noMP,test_average_precision,-0.04166666666666663
+fMRI,timeseries14,Classical Matched MP - Matched noMP,test_average_precision,0.0
+fMRI,timeseries16,Classical Matched MP - Matched noMP,test_average_precision,-0.375
+fMRI,timeseries2,Classical Matched MP - Matched noMP,test_average_precision,-0.4444444444444444
+fMRI,timeseries3,Classical Matched MP - Matched noMP,test_average_precision,-0.010679348452687337
+fMRI,timeseries4,Classical Matched MP - Matched noMP,test_average_precision,-0.034054707545984456
+fMRI,timeseries1,Classical Matched MP - Matched noMP,test_auroc,0.0
+fMRI,timeseries13,Classical Matched MP - Matched noMP,test_auroc,-0.125
+fMRI,timeseries14,Classical Matched MP - Matched noMP,test_auroc,0.0
+fMRI,timeseries16,Classical Matched MP - Matched noMP,test_auroc,-0.5
+fMRI,timeseries2,Classical Matched MP - Matched noMP,test_auroc,-0.3125
+fMRI,timeseries3,Classical Matched MP - Matched noMP,test_auroc,0.17763157894736842
+fMRI,timeseries4,Classical Matched MP - Matched noMP,test_auroc,0.013598326359832713
